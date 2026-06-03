@@ -29,6 +29,12 @@ $ PYTHONPATH=src python -m csvslice endpoints.csv --where status=active --count
 
 Columns come out in the order you list them, not the order in the file.
 
+## Exit codes
+
+- `0` the slice was written or counted.
+- `1` the input file could not be read or the output could not be written.
+- `2` the predicate or column list was rejected.
+
 ## Edge cases I hit
 
 - A predicate without `=` exits with code 2 and a short message.
